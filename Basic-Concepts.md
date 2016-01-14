@@ -30,7 +30,7 @@ The purpose of a GEXF document is to define a graph representing a network. Let 
 The GEXF document consists of a gexf element and a variety of subelements: graph, node, edge. In the remainder of this section we will discuss these elements in detail and show how they define a graph.
 
 ### Header
-n this section we discuss the parts of the document which are common to all GEXF documents, basically the gexf element and the meta declaration.
+In this section we discuss the parts of the document which are common to all GEXF documents, basically the gexf element and the meta declaration.
 
 ````xml
 <?xml version="1.1" encoding="UTF-8"?>
