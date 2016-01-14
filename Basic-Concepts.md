@@ -1,7 +1,7 @@
 ## Basic Concepts
 
 The purpose of a GEXF document is to define a graph representing a network. Let us start by considering the minimal graph shown in the figure below. It contains 2 nodes and 1 edge.
-![Simple](../res/simple.png)
+![Simple](http://i64.tinypic.com/2lsa73m.png)
 
 ### A Simple Graph
 ````xml
