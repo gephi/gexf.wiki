@@ -3,7 +3,7 @@
 
 GEXF format allows creating hierarchical graph structures e.g. for representing clustering. We model both a tree structure of ancestors and descendents, and a flat graph of nodes bound by edges.
 
-![Hierarchy](../res/hierarchy.png)
+![Hierarchy](http://i67.tinypic.com/2054glv.png)
 
 Two ways are available:
 * Nodes can simply host other nodes and so on.
